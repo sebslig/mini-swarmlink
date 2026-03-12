@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+build/
+dist/
+*.egg-info/
+.env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Data
+*.hdf5
+*.pb
+*.tflite
+
+# Logs
+logs/
+
+# OS
+.DS_Store
